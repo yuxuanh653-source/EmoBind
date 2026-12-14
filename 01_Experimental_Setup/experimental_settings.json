@@ -1,0 +1,19 @@
+{
+  "training_corpus": "ESD",
+  "evaluation_corpus": "MEAD",
+  "main_training_seeds": [
+    20260720,
+    20260721,
+    20260722
+  ],
+  "main_steps": 500,
+  "main_lambda": 1,
+  "curve_seed": 20260720,
+  "development_conditions": 250,
+  "main_conditions_per_seed": 500,
+  "auxiliary_layers": {
+    "wavlm": 9,
+    "wav2vec2": 6
+  },
+  "curve_raw_multiplier_to_pct": 100
+}

@@ -1,0 +1,3 @@
+encoder,n,correct,accuracy_pct
+wavlm,7890,5294,67.09759188846641
+wav2vec2,7890,4680,59.31558935361216

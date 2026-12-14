@@ -1,0 +1,7 @@
+arm,reference_state,n,correct,accuracy_pct
+standard_lm,matched,1200,419,34.91666666666667
+standard_lm,neutral,1200,215,17.916666666666668
+standard_lm,conflict,1200,215,17.916666666666668
+emobind,matched,1200,510,42.5
+emobind,neutral,1200,335,27.916666666666668
+emobind,conflict,1200,333,27.750000000000004
