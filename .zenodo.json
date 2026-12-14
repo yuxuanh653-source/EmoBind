@@ -5,7 +5,7 @@
     {
       "name": "Huang, Yuxuan",
       "affiliation": "Shenyang University of Chemical Technology"
-    },
+    }
   ]
   "description": "This dataset contains objective evaluation results and reproducibility scripts for EmoBind, a conditional contrastive training method for autoregressive emotional text-to-speech synthesis. It includes emotion recognition predictions, transcription error scores, ablation studies, hyperparameter evaluations, reference emotion experiments, and sensitivity analyses.",
   "keywords": [
@@ -15,5 +15,5 @@
     "Speech emotion recognition",
     "Autoregressive language modeling"
   ],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
